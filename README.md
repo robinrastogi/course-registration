@@ -9,6 +9,10 @@ Requires JDK 21 and an internet connection for the first Maven import.
 4. Run tests from the Maven tool window: **Lifecycle > test**.
 5. Run `CourseRegistrationApplication`, then send the calls in `requests.http`.
 
+## Postman testing
+A Postman collection is included at `src/test/resources/course-registration.postman_collection.json`.
+Import this file into Postman to test the course-registration API.
+
 ## Command line
 
     mvn test
