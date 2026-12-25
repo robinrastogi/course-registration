@@ -1,0 +1,20 @@
+### Enroll (201, 202 when full, 200 if repeated)
+POST http://localhost:8080/api/v1/offerings/CS201-A/registrations
+Content-Type: application/json
+
+{"learnerId": "L1"}
+
+### Registration status
+GET http://localhost:8080/api/v1/offerings/CS201-A/registrations/L1
+
+### Offering: seats, roster, waitlist
+GET http://localhost:8080/api/v1/offerings/CS201-A
+
+### Drop
+DELETE http://localhost:8080/api/v1/offerings/CS201-A/registrations/L1
+
+### Update completed courses
+PUT http://localhost:8080/api/v1/learners/L9/completed-courses
+Content-Type: application/json
+
+{"courses": ["CS101"]}
